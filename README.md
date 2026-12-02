@@ -135,12 +135,6 @@ Aggregate claim amounts indicate claim exposure and should not be interpreted as
 <img width="1317" height="741" alt="Overview dashboard with parameters creation" src="https://github.com/user-attachments/assets/ea27e44f-4cfc-4284-ba36-c459408f3294" />
 
 
-## Project Files
-
-- 
-- [SQL Analysis Script](SQL/Insurance_Claims_Analysis.sql)
-- [Power BI Dashboard](Power%20BI/Insurance_Claims_Dashboard.pbix)
-- [Detailed Project Report](Documentation/Insurance_Claims_Analysis_Report.pdf)
 
 ## Key Learnings
 
